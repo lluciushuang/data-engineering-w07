@@ -1,0 +1,13 @@
+commerce_analytics:
+  outputs:
+    dev:
+      type: duckdb
+      path: /workspace/data/de  v.duckdb  
+      threads: 1
+
+    prod:
+      type: duckdb
+      path: prod.duckdb
+      threads: 4
+
+  target: dev

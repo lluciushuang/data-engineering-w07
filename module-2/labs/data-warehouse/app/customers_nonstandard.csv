@@ -1,0 +1,203 @@
+customer_id,name,email,city,country,signup_date
+C0001,Bella Patel,bella.patel1@EXAMPLE.COM,Jakarta,Indonesia,2025/02/27
+C0002,Parker Davis,PARKER.DAVIS2@example.com,Manila,Philippines,13-10-2021
+C0003,Isaac Patel,Isaac.Patel3@example.com,New York,United States,"Feb 25, 2025"
+C0004,Tariq Thompson,tariq.thompson4@Example.Com,Surabaya,Indonesia,24 Apr 2024
+C0005,Jules Johnson,JULES.JOHNSON5@EXAMPLE.COM,Jakarta,Indonesia,07/11/2021
+C0006,Kai Davis,kai.davis6@EXAMPLE.COM,Auckland,New Zealand,2024.05.17
+C0007,Jamie Thompson,JAMIE.THOMPSON7@example.com,Bangkok,Thailand,06/01/2025
+C0007,Jamie Thompson,JAMIE.THOMPSON7@example.com,Bangkok,Thailand,06/01/2025
+C0008,Chloe Walker,Chloe.Walker8@example.com,Mumbai,India,2023/05/10
+C0009,Logan White,logan.white9@Example.Com,Bengaluru,India,24-07-2022
+C0010,Maya Wright,MAYA.WRIGHT10@EXAMPLE.COM,Jakarta,Indonesia,"Apr 04, 2025"
+C0011,Maya Brown,maya.brown11@EXAMPLE.COM,Toronto,Canada,16 May 2023
+C0012,Sydney Wilson,SYDNEY.WILSON12@example.com,Singapore,Singapore,03/17/2022
+C0013,Yasmin Allen,Yasmin.Allen13@example.com,Tokyo,Japan,2021.07.29
+C0014,Morgan Thomas,morgan.thomas14@Example.Com,Yogyakarta,Indonesia,06/01/2023
+C0015,Priya Anderson,PRIYA.ANDERSON15@EXAMPLE.COM,Dubai,United Arab Emirates,2022/06/26
+C0016,Maya Johnson,maya.johnson16@EXAMPLE.COM,Berlin,Germany,30-07-2023
+C0017,Reese Patel,REESE.PATEL17@example.com,Seoul,South Korea,"Jun 11, 2021"
+C0018,Sage Moore,Sage.Moore18@example.com,London,United Kingdom,20 Jun 2024
+C0019,Sara Wright,sara.wright19@Example.Com,Osaka,Japan,03/28/2024
+C0020,Hayden Walker,HAYDEN.WALKER20@EXAMPLE.COM,Surabaya,Indonesia,2021.04.04
+C0021,Daniel Davis,daniel.davis21@EXAMPLE.COM,Hanoi,Vietnam,13/06/2021
+C0022,Priya Davis,PRIYA.DAVIS22@example.com,Yogyakarta,Indonesia,2023/02/18
+C0022,Priya Davis,PRIYA.DAVIS22@example.com,Yogyakarta,Indonesia,2023/02/18
+C0023,Parker White,Parker.White23@example.com,London,United Kingdom,05-09-2025
+C0024,Dakota Brown,dakota.brown24@Example.Com,Osaka,Japan,"Dec 29, 2022"
+C0025,Kai Lewis,KAI.LEWIS25@EXAMPLE.COM,Ho Chi Minh City,Vietnam,08 Dec 2024
+C0026,Vera Lewis,vera.lewis26@EXAMPLE.COM,London,United Kingdom,05/27/2021
+C0027,Zion Clark,ZION.CLARK27@example.com,Kuala Lumpur,Malaysia,2023.12.30
+C0028,Hana Davis,Hana.Davis28@example.com,Kuala Lumpur,Malaysia,05/08/2023
+C0029,Elliot Wilson,elliot.wilson29@Example.Com,London,United Kingdom,2024/11/10
+C0030,Sage Davis,SAGE.DAVIS30@EXAMPLE.COM,New York,United States,27-10-2022
+C0031,Owen Allen,owen.allen31@EXAMPLE.COM,Bandung,Indonesia,"Apr 15, 2022"
+C0032,Nadia Johnson,NADIA.JOHNSON32@example.com,Tokyo,Japan,02 Apr 2023
+C0033,Parker Lee,Parker.Lee33@example.com,Bangkok,Thailand,03/07/2024
+C0034,Sara Walker,sara.walker34@Example.Com,Tokyo,Japan,2022.03.12
+C0035,Chloe Harris,CHLOE.HARRIS35@EXAMPLE.COM,Seoul,South Korea,17/12/2025
+C0036,Uma Clark,uma.clark36@EXAMPLE.COM,Sydney,Australia,2021/10/20
+C0037,Noah Garcia,NOAH.GARCIA37@example.com,Manila,Philippines,06-03-2025
+C0038,Sage Thompson,Sage.Thompson38@example.com,Ho Chi Minh City,Vietnam,"Mar 10, 2025"
+C0039,Wren Jackson,wren.jackson39@Example.Com,Bengaluru,India,29 Mar 2023
+C0040,Dakota Davis,DAKOTA.DAVIS40@EXAMPLE.COM,Singapore,Singapore,11/10/2023
+C0041,Nico Lee,nico.lee41@EXAMPLE.COM,Bandung,Indonesia,2025.10.30
+C0042,Avery Garcia,AVERY.GARCIA42@example.com,London,United Kingdom,24/11/2021
+C0043,Luna Lewis,Luna.Lewis43@example.com,Taipei,Taiwan,2024/05/06
+C0044,Casey Thomas,casey.thomas44@Example.Com,Seoul,South Korea,05-05-2024
+C0045,Lane Martin,LANE.MARTIN45@EXAMPLE.COM,Ho Chi Minh City,Vietnam,"Feb 08, 2024"
+C0046,Ryan Smith,ryan.smith46@EXAMPLE.COM,New York,United States,16 Jan 2025
+C0047,Avery Lewis,AVERY.LEWIS47@example.com,Mumbai,India,03/18/2025
+C0048,Parker Allen,Parker.Allen48@example.com,London,United Kingdom,2022.11.28
+C0049,Avery Moore,avery.moore49@Example.Com,Taipei,Taiwan,20/11/2021
+C0050,Lane Smith,LANE.SMITH50@EXAMPLE.COM,Berlin,Germany,2025/11/29
+C0051,Hana Wilson,hana.wilson51@EXAMPLE.COM,Auckland,New Zealand,10-04-2025
+C0052,Finley Martin,FINLEY.MARTIN52@example.com,Yogyakarta,Indonesia,"Nov 18, 2025"
+C0053,Bella Moore,Bella.Moore53@example.com,London,United Kingdom,06 Nov 2023
+C0054,Zion Miller,zion.miller54@Example.Com,Singapore,Singapore,02/05/2023
+C0055,Jenna Brown,JENNA.BROWN55@EXAMPLE.COM,Mumbai,India,2025.05.14
+C0056,Vera Martin,vera.martin56@EXAMPLE.COM,Jakarta,Indonesia,11/05/2024
+C0057,Sawyer Harris,SAWYER.HARRIS57@example.com,Jakarta,Indonesia,2021/08/18
+C0058,Vera Anderson,Vera.Anderson58@example.com,Hanoi,Vietnam,06-05-2022
+C0059,Jordan Davis,jordan.davis59@Example.Com,Bengaluru,India,"Jun 11, 2021"
+C0060,Morgan Hall,MORGAN.HALL60@EXAMPLE.COM,Melbourne,Australia,30 Jul 2025
+C0061,Casey Allen,casey.allen61@EXAMPLE.COM,Mumbai,India,04/18/2025
+C0062,Cameron Garcia,CAMERON.GARCIA62@example.com,New York,United States,2023.09.01
+C0063,Will Thompson,Will.Thompson63@example.com,Kuala Lumpur,Malaysia,27/06/2022
+C0064,Phoenix Wright,phoenix.wright64@Example.Com,Dubai,United Arab Emirates,2023/05/17
+C0065,Yasmin Miller,YASMIN.MILLER65@EXAMPLE.COM,Mumbai,India,27-03-2025
+C0066,Hana Walker,hana.walker66@EXAMPLE.COM,Bangkok,Thailand,"Dec 31, 2024"
+C0067,Rowan Thomas,ROWAN.THOMAS67@example.com,New York,United States,23 Aug 2024
+C0068,Dakota White,Dakota.White68@example.com,Auckland,New Zealand,07/14/2023
+C0069,Avery Davis,avery.davis69@Example.Com,Manila,Philippines,2021.05.12
+C0070,Sydney Smith,SYDNEY.SMITH70@EXAMPLE.COM,Bengaluru,India,09/02/2024
+C0071,Logan Martinez,logan.martinez71@EXAMPLE.COM,Manila,Philippines,2021/01/15
+C0072,Casey Walker,CASEY.WALKER72@example.com,London,United Kingdom,01-05-2021
+C0073,Logan Lee,Logan.Lee73@example.com,Bandung,Indonesia,"Oct 27, 2025"
+C0074,Sydney Lee,sydney.lee74@Example.Com,Auckland,New Zealand,03 May 2022
+C0075,Parker Lewis,PARKER.LEWIS75@EXAMPLE.COM,Melbourne,Australia,03/15/2022
+C0076,Reese Garcia,reese.garcia76@EXAMPLE.COM,Berlin,Germany,2025.12.13
+C0077,Tatum Martinez,TATUM.MARTINEZ77@example.com,Melbourne,Australia,13/05/2022
+C0078,Luna Harris,Luna.Harris78@example.com,Taipei,Taiwan,2022/01/25
+C0079,Riley Patel,riley.patel79@Example.Com,New York,United States,02-06-2023
+C0080,Blake Jackson,BLAKE.JACKSON80@EXAMPLE.COM,Taipei,Taiwan,"Aug 15, 2023"
+C0081,Ryan Hall,ryan.hall81@EXAMPLE.COM,Bandung,Indonesia,11 Oct 2024
+C0082,Chloe Clark,CHLOE.CLARK82@example.com,Yogyakarta,Indonesia,05/05/2021
+C0083,Harper Hall,Harper.Hall83@example.com,Tokyo,Japan,2025.06.28
+C0084,Ryan Patel,ryan.patel84@Example.Com,Manila,Philippines,28/01/2022
+C0085,Hayden Thompson,HAYDEN.THOMPSON85@EXAMPLE.COM,Sydney,Australia,2021/10/15
+C0086,Jules Brown,jules.brown86@EXAMPLE.COM,Ho Chi Minh City,Vietnam,06-08-2023
+C0087,Micah Wright,MICAH.WRIGHT87@example.com,Surabaya,Indonesia,"Jun 27, 2023"
+C0088,Maya Wright,Maya.Wright88@example.com,Mumbai,India,20 Jul 2021
+C0089,Jordan Clark,jordan.clark89@Example.Com,Mumbai,India,09/09/2025
+C0090,Alex Lee,ALEX.LEE90@EXAMPLE.COM,Manila,Philippines,2021.12.07
+C0091,Indigo Harris,indigo.harris91@EXAMPLE.COM,Melbourne,Australia,14/03/2022
+C0092,Ryan Thomas,RYAN.THOMAS92@example.com,Bandung,Indonesia,2021/12/04
+C0093,Elliot Smith,Elliot.Smith93@example.com,Seoul,South Korea,28-06-2022
+C0094,Vera Young,vera.young94@Example.Com,Sydney,Australia,"Aug 08, 2022"
+C0095,Jules Walker,JULES.WALKER95@EXAMPLE.COM,Berlin,Germany,24 May 2025
+C0096,Sage Lewis,sage.lewis96@EXAMPLE.COM,Toronto,Canada,09/24/2023
+C0097,Drew Miller,DREW.MILLER97@example.com,Hanoi,Vietnam,2022.03.22
+C0098,Yasmin Johnson,Yasmin.Johnson98@example.com,Bengaluru,India,15/02/2025
+C0099,Reese Johnson,reese.johnson99@Example.Com,Berlin,Germany,2022/10/05
+C0100,Jordan Johnson,JORDAN.JOHNSON100@EXAMPLE.COM,Bengaluru,India,04-09-2023
+C0101,Oakley Green,oakley.green101@EXAMPLE.COM,Auckland,New Zealand,"Nov 19, 2021"
+C0102,Jordan Martin,JORDAN.MARTIN102@example.com,Surabaya,Indonesia,10 Oct 2025
+C0103,Finley Lee,Finley.Lee103@example.com,Dubai,United Arab Emirates,05/20/2021
+C0104,Ethan Wright,ethan.wright104@Example.Com,Manila,Philippines,2023.04.07
+C0105,Avery Scott,AVERY.SCOTT105@EXAMPLE.COM,Bengaluru,India,20/05/2022
+C0106,Wren Robinson,wren.robinson106@EXAMPLE.COM,Bandung,Indonesia,2024/06/22
+C0107,Morgan Jackson,MORGAN.JACKSON107@example.com,New York,United States,10-04-2024
+C0108,Tatum Martin,Tatum.Martin108@example.com,Tokyo,Japan,"Jun 19, 2022"
+C0109,Kai Lewis,kai.lewis109@Example.Com,Toronto,Canada,06 Oct 2022
+C0110,Micah Wilson,MICAH.WILSON110@EXAMPLE.COM,Seoul,South Korea,09/26/2021
+C0111,Daniel Clark,daniel.clark111@EXAMPLE.COM,Hanoi,Vietnam,2023.07.26
+C0112,Sawyer Green,SAWYER.GREEN112@example.com,Surabaya,Indonesia,20/01/2021
+C0113,Lane Robinson,Lane.Robinson113@example.com,Bengaluru,India,2021/07/24
+C0114,Casey Thompson,casey.thompson114@Example.Com,Bangkok,Thailand,03-11-2023
+C0115,Noah Garcia,NOAH.GARCIA115@EXAMPLE.COM,Osaka,Japan,"Dec 10, 2025"
+C0116,Casey Scott,casey.scott116@EXAMPLE.COM,Manila,Philippines,27 Jan 2023
+C0117,Quinn Brown,QUINN.BROWN117@example.com,Sydney,Australia,09/04/2025
+C0118,Reese Walker,Reese.Walker118@example.com,Hanoi,Vietnam,2024.06.06
+C0119,Zara Young,zara.young119@Example.Com,London,United Kingdom,20/12/2023
+C0120,Alex Lewis,ALEX.LEWIS120@EXAMPLE.COM,Mumbai,India,2022/09/06
+C0121,Vera Lewis,vera.lewis121@EXAMPLE.COM,Yogyakarta,Indonesia,04-12-2025
+C0122,Cameron Wilson,CAMERON.WILSON122@example.com,Yogyakarta,Indonesia,"Dec 28, 2025"
+C0123,Riley Hall,Riley.Hall123@example.com,Mumbai,India,15 Nov 2021
+C0124,Parker Moore,parker.moore124@Example.Com,Dubai,United Arab Emirates,03/08/2022
+C0125,Grace Taylor,GRACE.TAYLOR125@EXAMPLE.COM,Bangkok,Thailand,2024.11.08
+C0126,Bella Wright,bella.wright126@EXAMPLE.COM,Ho Chi Minh City,Vietnam,02/11/2023
+C0127,Nico Wilson,NICO.WILSON127@example.com,Bandung,Indonesia,2021/07/09
+C0128,Bella Jackson,Bella.Jackson128@example.com,Ho Chi Minh City,Vietnam,01-04-2021
+C0129,Alex Taylor,alex.taylor129@Example.Com,Singapore,Singapore,"Jul 28, 2024"
+C0130,Zara Wilson,ZARA.WILSON130@EXAMPLE.COM,Kuala Lumpur,Malaysia,27 Feb 2025
+C0131,Kendall Thompson,kendall.thompson131@EXAMPLE.COM,Toronto,Canada,05/26/2023
+C0132,Sage Smith,SAGE.SMITH132@example.com,Yogyakarta,Indonesia,2021.06.04
+C0133,Will Scott,Will.Scott133@example.com,Toronto,Canada,02/11/2021
+C0134,Reese Johnson,reese.johnson134@Example.Com,Osaka,Japan,2024/04/07
+C0135,Sage Garcia,SAGE.GARCIA135@EXAMPLE.COM,Taipei,Taiwan,19-09-2021
+C0136,Taylor Moore,taylor.moore136@EXAMPLE.COM,Osaka,Japan,"Jun 19, 2025"
+C0137,Zara Wright,ZARA.WRIGHT137@example.com,Bandung,Indonesia,03 Jan 2023
+C0138,Kai Lewis,Kai.Lewis138@example.com,Manila,Philippines,09/27/2024
+C0139,Riley Anderson,riley.anderson139@Example.Com,Mumbai,India,2025.12.16
+C0140,Ryan Jackson,RYAN.JACKSON140@EXAMPLE.COM,Dubai,United Arab Emirates,15/03/2025
+C0141,Drew Green,drew.green141@EXAMPLE.COM,Manila,Philippines,2025/11/06
+C0142,Emerson Young,EMERSON.YOUNG142@example.com,Kuala Lumpur,Malaysia,11-12-2025
+C0143,Indigo Smith,Indigo.Smith143@example.com,Kuala Lumpur,Malaysia,"Feb 17, 2025"
+C0144,Vera Taylor,vera.taylor144@Example.Com,Taipei,Taiwan,01 Jul 2025
+C0145,Daniel Wright,DANIEL.WRIGHT145@EXAMPLE.COM,Berlin,Germany,07/19/2025
+C0146,Micah Wilson,micah.wilson146@EXAMPLE.COM,Kuala Lumpur,Malaysia,2025.06.01
+C0147,Farah Patel,FARAH.PATEL147@example.com,Seoul,South Korea,22/11/2025
+C0148,Taylor Wright,Taylor.Wright148@example.com,Melbourne,Australia,2022/04/01
+C0149,Hayden King,hayden.king149@Example.Com,Sydney,Australia,18-12-2022
+C0150,Rowan King,ROWAN.KING150@EXAMPLE.COM,Manila,Philippines,"Apr 02, 2022"
+C0151,Jamie Lewis,jamie.lewis151@EXAMPLE.COM,Bangkok,Thailand,28 Mar 2023
+C0152,Sydney Wilson,SYDNEY.WILSON152@example.com,Surabaya,Indonesia,05/03/2025
+C0153,Parker Anderson,Parker.Anderson153@example.com,London,United Kingdom,2023.11.10
+C0154,Harper Lewis,harper.lewis154@Example.Com,Mumbai,India,10/11/2022
+C0155,Will Smith,WILL.SMITH155@EXAMPLE.COM,Yogyakarta,Indonesia,2025/12/02
+C0156,Zara Wilson,zara.wilson156@EXAMPLE.COM,Kuala Lumpur,Malaysia,04-04-2024
+C0157,Yasmin Wilson,YASMIN.WILSON157@example.com,Bandung,Indonesia,"Aug 11, 2021"
+C0158,Zion Jackson,Zion.Jackson158@example.com,Osaka,Japan,01 Feb 2025
+C0159,Luna Taylor,luna.taylor159@Example.Com,Taipei,Taiwan,05/26/2024
+C0160,Zara Martin,ZARA.MARTIN160@EXAMPLE.COM,Yogyakarta,Indonesia,2023.02.28
+C0161,Tariq Martinez,tariq.martinez161@EXAMPLE.COM,Bangkok,Thailand,06/06/2022
+C0162,Taylor Walker,TAYLOR.WALKER162@example.com,Taipei,Taiwan,2021/01/04
+C0163,Phoenix Green,Phoenix.Green163@example.com,Mumbai,India,07-11-2024
+C0164,Hana Hall,hana.hall164@Example.Com,Berlin,Germany,"Oct 05, 2024"
+C0165,Hayden Anderson,HAYDEN.ANDERSON165@EXAMPLE.COM,Taipei,Taiwan,24 May 2021
+C0166,Will Lewis,will.lewis166@EXAMPLE.COM,Tokyo,Japan,06/30/2024
+C0167,Sawyer Lewis,SAWYER.LEWIS167@example.com,Yogyakarta,Indonesia,2025.01.14
+C0168,Tariq Moore,Tariq.Moore168@example.com,Auckland,New Zealand,26/09/2022
+C0169,Daniel Jackson,daniel.jackson169@Example.Com,Tokyo,Japan,2023/04/05
+C0170,Farah Moore,FARAH.MOORE170@EXAMPLE.COM,Mumbai,India,18-09-2021
+C0171,Hayden Jackson,hayden.jackson171@EXAMPLE.COM,New York,United States,"Feb 16, 2023"
+C0172,Ethan Hall,ETHAN.HALL172@example.com,Kuala Lumpur,Malaysia,14 Jun 2024
+C0173,Tatum Moore,Tatum.Moore173@example.com,Seoul,South Korea,01/28/2024
+C0174,Owen Smith,owen.smith174@Example.Com,Hanoi,Vietnam,2022.08.11
+C0175,Kai Jackson,KAI.JACKSON175@EXAMPLE.COM,Bengaluru,India,27/05/2024
+C0176,Chloe Taylor,chloe.taylor176@EXAMPLE.COM,Sydney,Australia,2023/06/24
+C0177,Kendall Lewis,KENDALL.LEWIS177@example.com,Bangkok,Thailand,13-11-2023
+C0178,Marley Young,Marley.Young178@example.com,Berlin,Germany,"Dec 14, 2021"
+C0179,Daniel Lee,daniel.lee179@Example.Com,Hanoi,Vietnam,22 Nov 2023
+C0180,Daniel Clark,DANIEL.CLARK180@EXAMPLE.COM,Dubai,United Arab Emirates,11/18/2022
+C0181,Morgan King,morgan.king181@EXAMPLE.COM,Manila,Philippines,2024.10.09
+C0182,Rowan Davis,ROWAN.DAVIS182@example.com,Bangkok,Thailand,29/10/2021
+C0183,Jamie Johnson,Jamie.Johnson183@example.com,Manila,Philippines,2023/09/01
+C0184,Aria Wright,aria.wright184@Example.Com,Surabaya,Indonesia,22-07-2023
+C0185,Indigo Scott,INDIGO.SCOTT185@EXAMPLE.COM,London,United Kingdom,"Mar 24, 2024"
+C0186,Hayden Walker,hayden.walker186@EXAMPLE.COM,Toronto,Canada,26 Feb 2023
+C0187,Nico Thomas,NICO.THOMAS187@example.com,Manila,Philippines,10/30/2021
+C0188,Chloe Walker,Chloe.Walker188@example.com,Jakarta,Indonesia,2025.03.18
+C0189,Ryan Allen,ryan.allen189@Example.Com,Yogyakarta,Indonesia,14/05/2025
+C0190,Jules Davis,JULES.DAVIS190@EXAMPLE.COM,Kuala Lumpur,Malaysia,2025/07/05
+C0191,Yasmin Walker,yasmin.walker191@EXAMPLE.COM,Auckland,New Zealand,10-08-2023
+C0192,Jordan Thompson,JORDAN.THOMPSON192@example.com,Manila,Philippines,"Oct 04, 2025"
+C0193,Avery White,Avery.White193@example.com,Singapore,Singapore,30 Jun 2025
+C0194,Lane Lewis,lane.lewis194@Example.Com,Auckland,New Zealand,02/19/2024
+C0195,Zion Taylor,ZION.TAYLOR195@EXAMPLE.COM,Sydney,Australia,2024.06.08
+C0196,Nadia Hall,nadia.hall196@EXAMPLE.COM,Auckland,New Zealand,24/05/2023
+C0197,Owen Green,OWEN.GREEN197@example.com,Mumbai,India,2023/07/03
+C0198,Tariq Brown,Tariq.Brown198@example.com,Berlin,Germany,31-10-2025
+C0199,Marley White,marley.white199@Example.Com,Ho Chi Minh City,Vietnam,"Mar 20, 2025"
+C0200,Micah King,MICAH.KING200@EXAMPLE.COM,London,United Kingdom,22 Jul 2022

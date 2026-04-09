@@ -1,0 +1,84 @@
+services:
+  dbt:
+    build:
+      context: .
+      dockerfile: dbt.Dockerfile
+    container_name: dbt_runner
+    working_dir: /workspace
+    volumes:
+      - $PWD/dbt:/workspace
+      - $PWD/data:/workspace/data
+    environment:
+      DUCKDB_PATH: /workspace/data/dev.duckdb
+      DBT_PROFILES_DIR: /workspace/.dbt
+    networks:
+      - de_labs_network
+    stdin_open: true
+    tty: true
+    command: ["bash"]
+
+  dbt-docs:
+    build:
+      context: .
+      dockerfile: dbt.Dockerfile
+    container_name: dbt_docs
+    working_dir: /workspace
+    volumes:
+      - ../dbt:/workspace
+      - ../data:/workspace/data
+    environment:
+      DUCKDB_PATH: /workspace/data/dev.duckdb
+      DBT_PROFILES_DIR: /workspace/.dbt
+    ports:
+      - "8081:8080"
+    networks:
+      - de_labs_network
+    command:
+      [
+        "bash",
+        "-lc",
+        "dbt docs generate --project-dir /workspace/commerce_analytics && dbt docs serve --host 0.0.0.0 --port 8080 --project-dir /workspace/commerce_analytics"
+      ]
+    profiles:
+      - docs
+
+  seed_app:
+    build:
+      context: ..
+      dockerfile: container/app.Dockerfile
+    container_name: seed_app
+    working_dir: /workspace
+    volumes:
+      - ../app:/workspace/app
+      - ../data:/workspace/data
+    environment:
+      DUCKDB_PATH: /workspace/data/dev.duckdb # /workspace/data/prod.duckdb
+    command: ["python", "app/seed.py"]
+    networks:
+      - de_labs_network
+    profiles:
+      - seed
+
+  metabase:
+    image: metabase/metabase:v0.49.13
+    container_name: metabase
+    ports:
+      - "3000:3000"
+    volumes:
+      - ../data:/data
+      - ../plugins:/plugins
+    environment:
+      - MB_DB_FILE=/data/metabase.db
+      - MB_PLUGINS_DIR=/plugins
+    networks:
+      - de_labs_network
+
+networks:
+  de_labs_network:
+    driver: bridge
+
+volumes:
+  duckdb_data:
+    driver: local
+  pgadmin_data:
+    driver: local
